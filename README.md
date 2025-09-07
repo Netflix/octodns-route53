@@ -57,7 +57,7 @@ Alternatively, you may leave out access_key_id, secret_access_key and session_to
 
 In general the account used will need full permissions on Route53.
 
-#### Ec2Souce
+#### Ec2Source
 
 ```yaml
 providers:
@@ -87,7 +87,7 @@ When the zone is a sub-zone of in-addr.arpa. PTR records will be created for pri
 
 When the zone is a sub-zone of ip6.arpa. PTR records will be created for IPv6 addresses that match the zone. The value(s) will be the fqdn(s) associated with that IPv6 address.
 
-#### ElbSouce
+#### ElbSource
 
 ```yaml
 providers:
@@ -111,7 +111,7 @@ Records are driven off of the ELB name and the tags attached to the ELB instance
 
 The value of the tag should be one or more fqdns separated by a `/` character. You can append a string to the name and all tag values with `append_to_names`.
 
-When a zone is being populated any fqdns matching the zone name will result in records CNAME records with the target value being the DNSName of the ELB instance.
+When a zone is being populated any fqdns matching the zone name will result in CNAME records with the target value being the DNSName of the ELB instance.
 
 #### Example Tags for EC2/ELB
 
